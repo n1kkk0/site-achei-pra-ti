@@ -1,7 +1,20 @@
 {
-  "atualizado_em": "28/11/2026 14:22",
-  "total": 13,
+  "atualizado_em": "28/11/2026 16:42",
+  "total": 14,
   "ofertas": [
+    {
+      "id": 66,
+      "titulo": "Shampoo Elseve Óleo Extraordinário 400 ml",
+      "preco_original": 36.59,
+      "preco_atual": 29.99,
+      "desconto": 18.0,
+      "economia": 6.6,
+      "avaliacao": 0.0,
+      "consultar_preco_na_loja": false,
+      "loja": "Shopee",
+      "link": "https://s.shopee.com.br/2gD4rQxIDT",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mv4v9et1t1xef1"
+    },
     {
       "id": 65,
       "titulo": "Frigideira Funda Tefal Refresh Ceramic 30 cm",
