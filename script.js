@@ -156,6 +156,7 @@ async function obterOfertasDinamicas() {
 
     const reaisVitrine = data.ofertas.map(o => {
       const emoji = emojiPorTitulo(o.titulo);
+      const consultarLoja = o.consultar_preco_na_loja === true;
       const off = Math.round(Number(o.desconto) || 0);
       const foto = (o.imagem && o.imagem.trim()) ? o.imagem.trim() : "";
 
@@ -164,15 +165,16 @@ async function obterOfertasDinamicas() {
         emoji: emoji,
         categoria: `${emoji} ${o.loja || "Oferta"}`,
         nome: o.titulo,
-        de: formatarMoedaBR(o.preco_original),
-        por: formatarMoedaBR(o.preco_atual),
-        desconto: `${off}% OFF`,
+        de: consultarLoja ? "" : formatarMoedaBR(o.preco_original),
+        por: consultarLoja ? "Ver preço na loja" : formatarMoedaBR(o.preco_atual),
+        desconto: consultarLoja ? "OFERTA" : `${off}% OFF`,
         link: o.link || ""
       };
     });
 
     const reaisFeed = data.ofertas.map(o => {
       const emoji = emojiPorTitulo(o.titulo);
+      const consultarLoja = o.consultar_preco_na_loja === true;
       const off = Math.round(Number(o.desconto) || 0);
       const foto = (o.imagem && o.imagem.trim()) ? o.imagem.trim() : "";
 
@@ -180,9 +182,9 @@ async function obterOfertasDinamicas() {
         imagem: foto,
         emoji: emoji,
         nome: nomeCurtoFeed(o.titulo, 20),
-        de: formatarMoedaBR(o.preco_original),
-        por: formatarMoedaBR(o.preco_atual),
-        off: `-${off}%`
+        de: consultarLoja ? "" : formatarMoedaBR(o.preco_original),
+        por: consultarLoja ? "Ver preço na loja" : formatarMoedaBR(o.preco_atual),
+        off: consultarLoja ? "OFERTA" : `-${off}%`
       };
     });
 
