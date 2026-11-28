@@ -1,7 +1,20 @@
 {
   "atualizado_em": "28/11/2026 16:42",
-  "total": 14,
+  "total": 15,
   "ofertas": [
+    {
+      "id": 67,
+      "titulo": "Panela de Pressão Tefal Opti'space 7 L em Inox",
+      "preco_original": 779.99,
+      "preco_atual": 358.4,
+      "desconto": 54.0,
+      "economia": 421.59,
+      "avaliacao": 0.0,
+      "consultar_preco_na_loja": false,
+      "loja": "Mercado Livre",
+      "link": "https://meli.la/1Fbz2Qe",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_782017-MLB120008717201_102026-F-panela-pressao-tefal-optispace-7-litros-inox-fundo-triplo.webp"
+    },
     {
       "id": 66,
       "titulo": "Shampoo Elseve Óleo Extraordinário 400 ml",
