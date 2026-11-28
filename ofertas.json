@@ -1,7 +1,20 @@
 {
   "atualizado_em": "28/11/2026 16:42",
-  "total": 15,
+  "total": 16,
   "ofertas": [
+    {
+      "id": 68,
+      "titulo": "Amazon Echo Dot Max com Alexa, grafite",
+      "preco_original": null,
+      "preco_atual": null,
+      "desconto": null,
+      "economia": null,
+      "avaliacao": null,
+      "consultar_preco_na_loja": true,
+      "loja": "Amazon",
+      "link": "https://www.amazon.com.br/dp/B0DKLQT9XR/ref=nosim?tag=acheiprati07-20",
+      "imagem": ""
+    },
     {
       "id": 67,
       "titulo": "Panela de Pressão Tefal Opti'space 7 L em Inox",
